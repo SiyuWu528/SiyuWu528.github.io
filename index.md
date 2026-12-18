@@ -14,7 +14,7 @@ Currently I am a tenure-track Assistant Professor of AI and Information Sciences
 # Recent news
 <div class="news-scroll" style="max-height: 280px; overflow-y: auto; padding: 4px 14px; border: 1px solid #ddd; border-radius: 6px; background: #fafafa; margin-bottom: 1.5em;" markdown="1">
 
-Dec 2026 - Paper "CogScheduler: Cognitive Model-Based Synthetic Users for Investigating Interaction Errors in Electronic Health Records," has been accepted for oral presentation at the 18th International Conference on Applied Human Factors and Ergonomics (AHFE 2027, human factors and inclusive design in medical diagnostics and devices track) in Málaga, Spain.
+Dec 2026 - CogScheduler paper has been accepted for oral presentation at the 18th International Conference on Applied Human Factors and Ergonomics (AHFE 2027, human factors and inclusive design in medical diagnostics and devices track) in Málaga, Spain.
 
 Nov 2026 - Frontiers of Rural Health and AI Pilot Grant funded by National Center for Advancing Translational Sciences (NIH), with Ramin Zand and Sara Imanpour.
 
