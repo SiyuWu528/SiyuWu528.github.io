@@ -11,7 +11,9 @@ I am a neurosymbolic AI researcher specializing in cognitive architectures and e
 
 Currently I am a tenure-track Assistant Professor of AI and Information Sciences and Technology in the School of Business Administration at Penn State Harrisburg, with co-hire at the <a href="https://icds.psu.edu/">Institute for Computational and Data Sciences (ICDS)</a>. I earned Ph.D. in Informatics from Penn State University, advised by <a href="https://www.frankritter.com/ritter.html">Frank Ritter</a>, and M.S. in Instructional Technology and Learning Sciences from Utah State University, where I studied <a href="https://par.nsf.gov/servlets/purl/10383213">agent-based modeling and connected learning</a> with <a href="https://cehs.usu.edu/itls/projects/ldl/">Hillary Swanson</a>, <a href="https://sites.northwestern.edu/uriwilensky/">Uri Wilensky</a>, and <a href="https://sesp.northwestern.edu/people/faculty/bruce-sherin.html">Bruce Sherin</a>. I had bachelor in Finance and previously worked as a certified metals trader at <a href="https://www.cmegroup.com/tools-information/find-a-broker/jinrui-futures.html" target="_blank">Jinrui Futures Co., Ltd</a> in Shanghai, China.
 
-# Recent news
+Recent news
+<div class="news-scroll" style="max-height: 280px; overflow-y: auto; padding: 4px 14px; border: 1px solid #ddd; border-radius: 6px; background: #fafafa; margin-bottom: 1.5em;" markdown="1">
+
 Dec 2026 - Paper "CogScheduler: Cognitive Model-Based Synthetic Users for Investigating Interaction Errors in Electronic Health Records," has been accepted for oral presentation at the 18th International Conference on Applied Human Factors and Ergonomics (AHFE 2027, human factors and inclusive design in medical diagnostics and devices track) in Málaga, Spain.
 
 Nov 2026 - Frontiers of Rural Health and AI Pilot Grant funded by National Center for Advancing Translational Sciences (NIH), with Ramin Zand and Sara Imanpour.
@@ -28,27 +30,39 @@ Aug 2026 — Decode the Mind of the Machine, with Aritra Bandyopadhyay, Alessand
 
 May–Aug 2026 — Earned my Ph.D. in Informatics and joined Penn State Harrisburg as a tenure-track Assistant Professor, with an ICDS co-hire and an affiliate appointment in Penn State's College of Information Sciences and Technology.
 
-<!----June 2026: Invited as a program committee for SBP-BRiMS 2026.--->
+June 2026 — Invited to serve on the program committee for SBP-BRiMS 2026.
 
-<!----May 2026: Gave a talk at the <a href="https://integratedcognition.ai/news/announcing-the-2026-soar-workshop/">2026 Soar Workshop</a> hosted by the <a href="https://integratedcognition.ai/">Center for Integrated Cognition</a>.--->
+May 2026 — Gave a talk at the <a href="https://integratedcognition.ai/news/announcing-the-2026-soar-workshop/">2026 Soar Workshop</a> hosted by the <a href="https://integratedcognition.ai/">Center for Integrated Cognition</a>.
 
-<!----April 2026: Invited as a reviewer for IEEE Transactions on Mechatronics, and Frontiers in Computer Science.--->
+April 2026 — Invited as a reviewer for IEEE Transactions on Mechatronics and Frontiers in Computer Science.
 
-<!----March 2026: Selected as a sponsored participant in the <a href="https://hcic.org/" target="_blank"> Human-Computer Interaction Consortium (HCIC)</a> by the College of IST.--->
+March 2026 — Selected as a sponsored participant in the <a href="https://hcic.org/" target="_blank">Human-Computer Interaction Consortium (HCIC)</a> by the College of IST.
 
-<!----Jan 2026: Invited as a reviewer for NeSy 2026.--->
-<!----Oct : Recognized with SBP-BRiMs conference scholarship, and become CHI 2026 reviewer.--->
-<!----Oct: Present Cognitive Multi Agent at <a href ="https://www.icds.psu.edu/icds-symposium-2025/">Institute for Computational and Data Sciences (ICDS) Symposium, PSU </a>--->
-<!----Aug: Patent w/ Dan Kushnir @Bell Labs submitted for review.--->
-<!----July: CogDriver won best paper @AHFE 2025.--->
-<!----July: Grant proposal on human-agent interaction with a neurosymbolic decision-making multi-agent system is funded by <a href="https://ssri.psu.edu/funding">Penn State SSRI Level 1</a>. <br> <br>--->
-<!----Summer: ML&AI interning at <a href="https://www.nokia.com/bell-labs/">Bell labs</a>. Advised by <a href="https://www.nokia.com/people/dan-kushnir/">Dan Kushnir</a>.--->
-<!---**Feb 2025**: **LLM-ACTR: from Cognitive Models to LLMs in Manufacturing Solutions** (<u>Siyu Wu</u>, Alessandro Oltramari, Jonathan Francis, C. Lee Giles, Frank E. Ritter) has been accepted for presentation at AAAI-MAKE 2025.--->
-<!----**Jan 2025**: My undergraduate mentee Christian Wasta's first-author paper, **CogDriver: The Longest-Running Autonomous Driving Cognitive Model Exhibits Human Factors**, co-authored by Siyu Wu and Frank Ritter, has been accepted for presentation at AHFE 2025.--->
-<!---- **Sep 2024**: co-authored <a href= "https://scholarcommons.sc.edu/csce_facpub/310/">neural symbolic AI book chapter preprint</a> with <a href="https://scholar.google.com/citations?user=LpOo_IUAAAAJ&hl=en">Kaushik Roy</a>, Alessandro Oltramari is now accessible online.<br>--->
-<!---- **July 2024**: paper **VSM-ACT-R: Toward Using Cognitive Architecture For Manufacturing Solutions**.<br> <u>Wu, S.</u>, <a href="https://carnegiebosch.cmu.edu/team/bios/oltramari-alessandro.html">Alessandro Oltramari</a>, Frank Ritter, get accepted to 
-17th International Conference on Social Computing, Behavioral-Cultural Modeling & Prediction and Behavior Representation in Modeling and Simulation (SBP-BRIMs) for oral presentation.--->
-<!---- **Aug 2024**: Completed internship at <a href= "https://www.bosch-ai.com/"> Bosch Center for AI</a> advised by <a href="https://carnegiebosch.cmu.edu/team/bios/oltramari-alessandro.html"> Dr. Alessandro Oltramari</a>, collaborated with <a href="https://www.bosch.com/research/about-bosch-research/our-research-experts/cory-henson/"> Dr. Cory Henson</a>, and <a href="https://www.bosch.us/news-and-stories/jonathan-francis/"> Dr. Jonathan Francis </a>. <br>--->
+Jan 2026 — Invited as a reviewer for NeSy 2026.
+
+Oct 2025 — Recognized with an SBP-BRiMS conference scholarship, and became a CHI 2026 reviewer.
+
+Oct 2025 — Presented Cognitive Multi Agent at the <a href="https://www.icds.psu.edu/icds-symposium-2025/">Institute for Computational and Data Sciences (ICDS) Symposium, PSU</a>.
+
+Aug 2025 — Patent with Dan Kushnir at Bell Labs submitted for review.
+
+July 2025 — CogDriver won best student paper at AHFE 2025.
+
+July 2025 — Grant proposal on human-agent interaction with a neurosymbolic decision-making multi-agent system funded by <a href="https://ssri.psu.edu/funding">Penn State SSRI Level 1</a>.
+
+Summer 2025 — ML & AI intern at <a href="https://www.nokia.com/bell-labs/">Bell Labs</a>, advised by <a href="https://www.nokia.com/people/dan-kushnir/">Dan Kushnir</a>.
+
+Feb 2025 — LLM-ACTR: from Cognitive Models to LLMs in Manufacturing Solutions (<u>Siyu Wu</u>, Alessandro Oltramari, Jonathan Francis, C. Lee Giles, Frank E. Ritter) accepted for presentation at AAAI-MAKE 2025.
+
+Jan 2025 — My undergraduate mentee Christian Wasta's first-author paper, CogDriver: The Longest-Running Autonomous Driving Cognitive Model Exhibits Human Factors, co-authored with Frank Ritter, accepted for presentation at AHFE 2025.
+
+Sep 2024 — Co-authored <a href="https://scholarcommons.sc.edu/csce_facpub/310/">neurosymbolic AI book chapter preprint</a> with <a href="https://scholar.google.com/citations?user=LpOo_IUAAAAJ&hl=en">Kaushik Roy</a> and Alessandro Oltramari, now accessible online.
+
+Aug 2024 — Completed internship at <a href="https://www.bosch-ai.com/">Bosch Center for AI</a>, advised by <a href="https://carnegiebosch.cmu.edu/team/bios/oltramari-alessandro.html">Alessandro Oltramari</a>, in collaboration with <a href="https://www.bosch.com/research/about-bosch-research/our-research-experts/cory-henson/">Cory Henson</a> and <a href="https://www.bosch.us/news-and-stories/jonathan-francis/">Jonathan Francis</a>.
+
+July 2024 — Paper VSM-ACT-R: Toward Using Cognitive Architecture For Manufacturing Solutions (<u>Siyu Wu</u>, <a href="https://carnegiebosch.cmu.edu/team/bios/oltramari-alessandro.html">Alessandro Oltramari</a>, Frank Ritter) accepted for oral presentation at the 17th International Conference on Social Computing, Behavioral-Cultural Modeling & Prediction and Behavior Representation in Modeling and Simulation (SBP-BRiMS).
+
+</div>
 
 # Selected publications
 - **CogDriver: The Longest-Running Autonomous Driving Cognitive Model Exhibits Human Factors**.<br>
